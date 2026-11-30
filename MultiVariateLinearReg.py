@@ -26,4 +26,27 @@ def computeCost(X,y,theta):
     tobesummed=np.power(((X @ theta.T)-y),2)
     return np.sum(tobesummed)/(2 * len(X))
 
-print(computeCost(X,y,theta))
+def gradientDescent(X,y,theta,iterations,LearningRate):
+    cost = np.zeros(iterations) #basically our error rate
+    for i in range(iterations):
+        theta=theta - (LearningRate/len(X)) * np.sum(X * (X @ theta.T - y),axis=0)
+        cost[i] = computeCost(X,y,theta)
+
+    return theta,cost
+
+#running the gradient descent and cost function
+g,cost = gradientDescent(X,y,theta,iterations,LearningRate)
+print(g)
+
+finalcost=computeCost(X,y,g)
+print(finalcost)
+
+
+
+#plotting
+fig,ax = plt.subplots()
+ax.plot(np.arange(iterations),cost,'r')
+ax.set_xlabel('Iterations')
+ax.set_ylabel('Cost')
+ax.set_title('Error vs Training Epoch')
+plt.show() #you can either save it as a image file , or install a GUI backend for this to work 
