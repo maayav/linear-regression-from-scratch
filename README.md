@@ -62,7 +62,7 @@ The price and the features were standardized (mean 0, standard deviation 1), so 
 - In this fit, size has a strong positive coefficient and the number of bedrooms has a small negative one.
 
 <!-- After saving your plots in an images/ folder, remove these comment markers:
-![Cost curve](images/cost_curve.png)
+![Cost curve](images/error_vs_epoch.png)
 -->
 
 ## How to run

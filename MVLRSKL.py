@@ -50,7 +50,7 @@ ax.plot(np.arange(iterations),cost,'r')
 ax.set_xlabel('Iterations')
 ax.set_ylabel('Cost')
 ax.set_title('Error vs Training Epoch')
-plt.savefig('error_vs_epoch.png', dpi=300, bbox_inches='tight')
+plt.savefig('images/error_vs_epoch.png', dpi=300, bbox_inches='tight')
 plt.show() #you can either save it as a image file , or install a GUI backend for this to work 
 
 #--scikit-learn comparision -- 
